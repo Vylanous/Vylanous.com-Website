@@ -119,6 +119,21 @@ export function Footer() {
           </div>
         )}
       </div>
+      <div className="flex justify-center px-5 pb-10 sm:px-8">
+        <a
+          href="https://websitelaunches.com/site/vylanous.com"
+          target="_blank"
+          rel="noopener"
+          aria-label="Established online - Public launch record"
+        >
+          <img
+            src="https://websitelaunches.com/badge/vylanous.com.svg?theme=dark"
+            alt="Established online - Public launch record"
+            width={255}
+            height={55}
+          />
+        </a>
+      </div>
       <div className="border-t border-white/[0.06]">
         <div className="flex max-w-7xl flex-col items-center justify-between gap-2 px-5 py-5 font-body text-sm text-vb-muted sm:flex-row sm:px-8 mx-auto">
           <p>© {new Date().getFullYear()} Vylanous Beats. All rights reserved.</p>
